@@ -8,7 +8,7 @@ questions = (
     "Q7. x = [1, 2, 3]  print(x[1])",
     "Q8. Which operator is used for exponentiation in Python?",
     "Q9. Which of the following is not a mutable data type in Python?",
-    "Q10. Which of the following statements is used to handle exceptions in Python?"
+    "Q10. Which of the following statements is used to handle exceptions in Python?"              
 )
 options = (
     (
@@ -69,7 +69,7 @@ options = (
     "A. try-catch",
     "B. try-catch-finally",
     "C. try-except",
-    "D. do-except"
+    "D. do-except"                                                                                                               
 )
 )
 answers = ('B','C','B','C','C','B','B','C','C','C')
